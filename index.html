@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Index du Dépôt</title>
+    <style>
+        /* DESIGN GITHUB DARK MODERN */
+        :root {
+            --bg: #0d1117;
+            --border: #30363d;
+            --text-main: #c9d1d9;
+            --text-muted: #8b949e;
+            --accent: #58a6ff;
+            --hover-bg: #161b22;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+            background-color: var(--bg);
+            color: var(--text-main);
+            margin: 0;
+            padding: 2rem;
+            line-height: 1.5;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        header {
+            margin-bottom: 2rem;
+            padding-bottom: 1rem;
+            border-bottom: 1px solid var(--border);
+        }
+        h1 { margin: 0; font-size: 1.5rem; color: var(--text-main); }
+        .subtitle { color: var(--text-muted); font-size: 0.9rem; margin-top: 5px; }
+
+        .file-list {
+            border: 1px solid var(--border);
+            border-radius: 6px;
+            overflow: hidden;
+        }
+
+        .repo-item {
+            display: flex;
+            align-items: center;
+            padding: 16px;
+            background: var(--bg);
+            border-bottom: 1px solid var(--border);
+            text-decoration: none;
+            color: inherit;
+            transition: background 0.2s;
+        }
+        .repo-item:last-child { border-bottom: none; }
+        .repo-item:hover { background-color: var(--hover-bg); }
+
+        .icon-container { 
+            margin-right: 15px; 
+            font-size: 1.2rem;
+            color: var(--text-muted);
+        }
+        
+        .details { flex: 1; min-width: 0; }
+        .filename { 
+            font-weight: 600; 
+            color: var(--accent); 
+            margin-bottom: 2px;
+            white-space: nowrap; 
+            overflow: hidden; 
+            text-overflow: ellipsis; 
+        }
+        .repo-item:hover .filename { text-decoration: underline; }
+        
+        .desc { font-size: 0.85rem; color: var(--text-muted); }
+        
+        .meta { 
+            font-size: 0.75rem; 
+            color: var(--text-muted); 
+            border: 1px solid var(--border);
+            padding: 2px 6px;
+            border-radius: 10px;
+            margin-left: 10px;
+        }
+
+        footer {
+            margin-top: 3rem;
+            text-align: center;
+            font-size: 0.8rem;
+            color: var(--text-muted);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Index des Fichiers</h1>
+            <div class="subtitle">Documentation et ressources publiques</div>
+        </header>
+
+        <div class="file-list">
+            
+                <a href="arrondissement - droite - interactif.html" class="repo-item">
+                    <div class="icon-container">
+                        🌐
+                    </div>
+                    <div class="details">
+                        <div class="filename">arrondissement - droite - interactif.html</div>
+                        <div class="desc">Page Web : Arrondissement   droite   interactif</div>
+                    </div>
+                    <div class="meta">HTML</div>
+                </a>
+                <a href="EB6 - L9- droite graduée.html" class="repo-item">
+                    <div class="icon-container">
+                        🌐
+                    </div>
+                    <div class="details">
+                        <div class="filename">EB6 - L9- droite graduée.html</div>
+                        <div class="desc">Page Web : EB6   L9  droite graduée</div>
+                    </div>
+                    <div class="meta">HTML</div>
+                </a>
+                <a href="EB6 - L9.html" class="repo-item">
+                    <div class="icon-container">
+                        🌐
+                    </div>
+                    <div class="details">
+                        <div class="filename">EB6 - L9.html</div>
+                        <div class="desc">Page Web : EB6   L9</div>
+                    </div>
+                    <div class="meta">HTML</div>
+                </a>
+                <a href="générateur de fiches arrondi_5.html" class="repo-item">
+                    <div class="icon-container">
+                        🌐
+                    </div>
+                    <div class="details">
+                        <div class="filename">générateur de fiches arrondi_5.html</div>
+                        <div class="desc">Page Web : Générateur de fiches arrondi 5</div>
+                    </div>
+                    <div class="meta">HTML</div>
+                </a>
+                <a href="GPT-5-Outils-caches.pdf" class="repo-item">
+                    <div class="icon-container">
+                        📕
+                    </div>
+                    <div class="details">
+                        <div class="filename">GPT-5-Outils-caches.pdf</div>
+                        <div class="desc">Document PDF : GPT 5 Outils caches</div>
+                    </div>
+                    <div class="meta">PDF</div>
+                </a>
+                <a href="Guide IA enseignants.pdf" class="repo-item">
+                    <div class="icon-container">
+                        📕
+                    </div>
+                    <div class="details">
+                        <div class="filename">Guide IA enseignants.pdf</div>
+                        <div class="desc">Document PDF : Guide IA enseignants</div>
+                    </div>
+                    <div class="meta">PDF</div>
+                </a>
+                <a href="NBre de - Chiffre de-v4.html" class="repo-item">
+                    <div class="icon-container">
+                        🌐
+                    </div>
+                    <div class="details">
+                        <div class="filename">NBre de - Chiffre de-v4.html</div>
+                        <div class="desc">Page Web : NBre de   Chiffre de v4</div>
+                    </div>
+                    <div class="meta">HTML</div>
+                </a>
+                <a href="NBre de - Chiffre de-v5.html" class="repo-item">
+                    <div class="icon-container">
+                        🌐
+                    </div>
+                    <div class="details">
+                        <div class="filename">NBre de - Chiffre de-v5.html</div>
+                        <div class="desc">Page Web : NBre de   Chiffre de v5</div>
+                    </div>
+                    <div class="meta">HTML</div>
+                </a>
+        </div>
+
+        <footer>
+            <p>Généré pour GitHub Pages</p>
+        </footer>
+    </div>
+</body>
+</html>
